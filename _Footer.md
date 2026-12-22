@@ -1,0 +1,1 @@
+[mazongYY/2fa](https://github.com/mazongYY/2fa) · [MIT 许可证](https://github.com/mazongYY/2fa/blob/main/LICENSE) · 基于 [wuzf/2fa](https://github.com/wuzf/2fa) 重构 · [提交规范](https://github.com/mazongYY/2fa/blob/main/.github/COMMIT_CONVENTION.md)
